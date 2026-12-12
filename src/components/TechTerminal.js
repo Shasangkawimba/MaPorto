@@ -48,8 +48,8 @@ export default function TechTerminal() {
               <div className={styles.specs}>
                 <p><span className={styles.key}>Host:</span> Belvarchie Arief Putra Shasangkawimba</p>
                 <p><span className={styles.key}>Uptime:</span> 1+ Years Experience</p>
-                <p><span className={styles.key}>Focus:</span> Backend Systems & Approval Workflows</p>
-                <p><span className={styles.key}>Shell:</span> Laravel / PHP / Inertia</p>
+                <p><span className={styles.key}>Focus:</span> Backend & Fullstack Development</p>
+                <p><span className={styles.key}>Shell:</span> Laravel / Next.js / TypeScript</p>
                 <p><span className={styles.key}>Status:</span> University Student — Information Systems</p>
                 <p><span className={styles.key}>Mode:</span> Building & learning, one system at a time</p>
               </div>

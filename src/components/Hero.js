@@ -41,7 +41,6 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
           >
-            <span className={styles.pulse}></span>
             <span className={styles.badgeText}>Available for new projects</span>
           </motion.div>
 
@@ -65,7 +64,7 @@ export default function Hero() {
           >
             <div className={styles.techTag}>
               <span className={styles.bracket}>&lt;</span> 
-              Backend Developer 
+              Backend &amp; Fullstack Developer 
               <span className={styles.bracket}> /&gt;</span>
             </div>
             <p className={styles.desc}>
@@ -82,8 +81,8 @@ export default function Hero() {
         >
           <ProfileCard
             name="Belvarchie"
-            title="Backend Developer"
-            handle="belvarchie"
+            title="Backend & Fullstack Developer"
+            handle="shasangka"
             status="Online"
             contactText="Contact Me"
             avatarUrl="/Profile.png"

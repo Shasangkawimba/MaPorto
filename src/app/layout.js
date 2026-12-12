@@ -23,8 +23,8 @@ const b612 = B612_Mono({
 });
 
 export const metadata = {
-  title: "Belvarchie | Backend Developer",
-  description: "Portfolio of Belvarchie, Backend Developer.",
+  title: "Belvarchie | Backend & Fullstack Developer",
+  description: "Portfolio of Belvarchie, Backend & Fullstack Developer.",
 };
 
 export default function RootLayout({ children }) {

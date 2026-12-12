@@ -193,4 +193,10 @@
   .mobileNavWrapper {
     display: block;
   }
+  /* Near-opaque on mobile, so the blur only costs GPU while scrolling. */
+  .mobilePill,
+  .mobileMenu {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }

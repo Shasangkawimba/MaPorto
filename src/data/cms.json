@@ -3,34 +3,34 @@
     {
       "title": "Pasar Antar",
       "slug": "pasar-antar",
-      "tag": "Laravel • React • Inertia.js • Redis • PostgreSQL",
-      "desc": "A real-time traditional market delivery platform. Engineered a 3-party state machine connecting buyers, shoppers, and admins with live WebSocket updates and background order aggregation.",
+      "tag": "Laravel • React • PostgreSQL • Redis • Docker • Nginx",
+      "desc": "Traditional market errand platform with a three-role order flow (buyer, Joki, admin) and a state machine with real-time WebSocket updates. Shipped with GitHub Actions CI/CD and a 7-container Docker Compose deployment on a Linux VPS (Nginx, Let's Encrypt HTTPS).",
       "githubUrl": "https://github.com/Shasangkawimba/PasarAntar",
-      "liveUrl": "#"
+      "liveUrl": "https://pasarantar.shasangka.my.id"
     },
     {
-      "title": "Singkat Saja",
-      "slug": "singkat-saja",
-      "tag": "Laravel • React • Inertia.js • Redis • PostgreSQL",
-      "desc": "High-performance URL shortener and redirect engine. Features custom aliases, expiration constraints, and a built-in analytics dashboard to track click engagement and traffic metrics.",
-      "githubUrl": "https://github.com/Shasangkawimba/SingkatSaja",
-      "liveUrl": "#"
-    },
-    {
-      "title": "Vendura",
-      "slug": "vendura",
-      "tag": "Laravel • React • Inertia.js • Redis • PostgreSQL",
-      "desc": "Enterprise compliance and contract management system. Implemented multi-tier approval workflows, document versioning, and automated background jobs for expiration tracking.",
-      "githubUrl": "https://github.com/Shasangkawimba/vendura",
-      "liveUrl": "#"
+      "title": "Vitara",
+      "slug": "vitara",
+      "tag": "React • Express.js • Prisma • PostgreSQL • LangChain.js • Gemini",
+      "desc": "Work health assistant for gig workers. Built the Ergo-Coach AI feature end to end with LangChain.js (Gemini as the main model, Groq as fallback), plus email/password, Google OAuth and JWT auth. React on Vercel and Express on Railway with a Neon Postgres database.",
+      "githubUrl": "https://github.com/Shasangkawimba/Vitara",
+      "liveUrl": "https://vitara-gig.vercel.app"
     },
     {
       "title": "StikIn",
       "slug": "stikin",
-      "tag": "Laravel • Blade • Alpine.js • WA Gateway • MySQL",
-      "desc": "PlayStation rental booking system built to handle high-concurrency race conditions. Utilizes strict database row-locking to guarantee zero double-bookings alongside real-time WhatsApp alerts.",
+      "tag": "Laravel • Blade • Alpine.js • MySQL • WhatsApp Gateway • Docker",
+      "desc": "PlayStation rental booking system that prevents double-booking under concurrent requests using database row-locking, with a WhatsApp Gateway for automatic booking notifications.",
       "githubUrl": "https://github.com/Shasangkawimba/StikIn",
-      "liveUrl": "#"
+      "liveUrl": "https://stikin.shasangka.my.id"
+    },
+    {
+      "title": "UnnesHub",
+      "slug": "unneshub",
+      "tag": "Next.js • TypeScript • PostgreSQL • Prisma",
+      "desc": "UNNES student community platform with UNNES-email-only auth and Student, Community Admin and Global Admin roles. Built the schema and API for communities with admin approval, anonymous posts, nested comments and likes.",
+      "githubUrl": "https://github.com/Shasangkawimba/UnnesHub",
+      "liveUrl": "https://unneshub.vercel.app"
     }
   ],
   "services": [

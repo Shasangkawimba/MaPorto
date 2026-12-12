@@ -84,6 +84,8 @@ export default function Skills() {
         { name: "PHP", slug: "php" },
         { name: "PostgreSQL", slug: "postgresql" },
         { name: "Redis", slug: "redis" },
+        { name: "Go", slug: "go" },
+        { name: "Node.js", slug: "nodedotjs" },
       ]
     },
     {
@@ -93,9 +95,11 @@ export default function Skills() {
       desc: "Comfortable building interactive interfaces on top of backend systems using React and Inertia..",
       skills: [
         { name: "React", slug: "react" },
-        { name: "Inertia.js", slug: "inertiajs" },
+        { name: "Inertia.js", slug: "inertia" },
+        { name: "Next.js", slug: "nextdotjs" },
         { name: "TypeScript", slug: "typescript" },
         { name: "TailwindCSS", slug: "tailwindcss" },
+        { name: "Alpine.js", slug: "alpinedotjs" },
       ]
     },
     {
@@ -105,9 +109,11 @@ export default function Skills() {
       desc: "Containerizing and deploying applications with Docker, managing servers end-to-end.",
       skills: [
         { name: "Docker", slug: "docker" },
+        { name: "GitHub Actions", slug: "githubactions" },
         { name: "Nginx", slug: "nginx" },
         { name: "Linux", slug: "linux" },
-        { name: "Git", slug: "git" },
+        { name: "Vercel", slug: "vercel" },
+        { name: "Railway", slug: "railway" },
       ]
     },
     {
@@ -119,7 +125,9 @@ export default function Skills() {
         { name: "Git", slug: "git" },
         { name: "GitHub", slug: "github" },
         { name: "Postman", slug: "postman" },
-        { name: "Pest", slug: "pest" },
+        { name: "Prisma", slug: "prisma" },
+        { name: "Jira", slug: "jira" },
+        { name: "Trello", slug: "trello" },
       ]
     }
   ];

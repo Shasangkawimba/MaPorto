@@ -67,7 +67,7 @@ export default function CTA() {
                 <Link href="https://github.com/Shasangkawimba" target="_blank" className={styles.socialLink}>GitHub</Link>
               </MagneticButton>
               <MagneticButton>
-                <Link href="https://linkedin.com" target="_blank" className={styles.socialLink}>LinkedIn</Link>
+                <Link href="https://linkedin.com/in/belvarchie220206" target="_blank" className={styles.socialLink}>LinkedIn</Link>
               </MagneticButton>
             </div>
           </div>

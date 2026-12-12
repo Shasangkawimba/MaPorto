@@ -1,4 +1,4 @@
-import { Box, Code, Globe, ShoppingCart, Briefcase, Gamepad2, Link } from "lucide-react";
+import { Box, Code, Globe, ShoppingCart, Gamepad2, HeartPulse, Users } from "lucide-react";
 import styles from "./Card.module.css";
 
 export default function Card({ title, tag, desc, githubUrl, liveUrl, index }) {
@@ -8,9 +8,9 @@ export default function Card({ title, tag, desc, githubUrl, liveUrl, index }) {
   // Dynamically select a premium icon based on the project title
   let ProjectIcon = Box;
   if (title.toLowerCase().includes("pasar")) ProjectIcon = ShoppingCart;
-  else if (title.toLowerCase().includes("vendura")) ProjectIcon = Briefcase;
+  else if (title.toLowerCase().includes("vitara")) ProjectIcon = HeartPulse;
   else if (title.toLowerCase().includes("stikin")) ProjectIcon = Gamepad2;
-  else if (title.toLowerCase().includes("singkat")) ProjectIcon = Link;
+  else if (title.toLowerCase().includes("unnes")) ProjectIcon = Users;
 
   return (
     <div className={styles.card}>

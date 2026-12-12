@@ -308,6 +308,10 @@
 }
 
 @media (max-width: 768px) {
+  .pc-card {
+    animation: none;
+  }
+
   .pc-details {
     top: 2em;
   }
